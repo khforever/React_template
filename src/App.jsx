@@ -1,6 +1,5 @@
-  
-//  import './App.css'
-
+ import React from 'react';
+import ToDoList from './assets/TodoList';
 
 
 function App() {
@@ -12,7 +11,7 @@ function App() {
 
 
  <>
- hello world
+ <ToDoList/>
  
      
     </>
