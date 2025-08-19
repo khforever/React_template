@@ -1,0 +1,26 @@
+Create todo list app : 
+• Each task should be an object with the following properties:
+		id: number
+		title: string
+		description: string
+		completed: boolean
+• Create a state variable todos to store the list of tasks.
+• ⁠Create a state variable newTodo to store form input: {title: “” description: “” }
+
+Form & Event Handling:
+	1.	Implement a form containing:
+	•	An input field for the title
+	•	An input field for the description
+	•	An Add Task button
+	2.	On form submission:
+	•	Add a new task to the todos array with completed set to false and a unique id
+	•	Reset the newTodo form state to empty values
+	3.	For each task, implement a Toggle Complete button that switches the completed status between true and false
+
+Conditional Rendering:
+	•	For each task:
+	•	If completed is true, display “✅ Done”
+	•	Otherwise, display “⏳ In Progress”
+	•	At the top of the page:
+	•	If there are no tasks, display “No tasks yet, start by adding one!”
+	•	Otherwise, display “You have X tasks, Y completed” where X is the total number of tasks and Y is the number of completed tasks
